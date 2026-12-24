@@ -10,6 +10,14 @@
 
 A one-page A4 resume for QA engineers, test automation engineers and SDETs. A skills and tools block grouped by frameworks, languages, CI and cloud and test types sits right under the header, and each job ends with a muted coverage line of test counts, run time and flake rate. One clean sans typeface, a cool cyan accent, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for QA engineers, test automation engineers and SDETs.
+
+## Keywords
+
+Assay resume template, Assay resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
